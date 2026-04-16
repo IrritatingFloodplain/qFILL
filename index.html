@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>qFILL</title>
+
+<style>
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+font-family: Arial, sans-serif;
+}
+
+body {
+background: #ffffff;
+color: #000;
+}
+
+/* HEADER */
+header {
+padding: 30px;
+border-bottom: 2px solid black;
+}
+
+.logo {
+font-size: 32px;
+font-weight: bold;
+letter-spacing: 5px;
+}
+
+/* GRID */
+.container {
+padding: 40px;
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+gap: 25px;
+}
+
+/* CARD */
+.card {
+background: #000;
+color: #fff;
+padding: 20px;
+height: 320px;
+display: flex;
+flex-direction: column;
+justify-content: space-between;
+
+/* brutal sharp edges */
+border: 2px solid #000;
+
+/* animation */
+transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+transform: translateY(-8px);
+box-shadow: 8px 8px 0px #000;
+}
+
+/* IMAGE */
+.card img {
+width: 100%;
+height: 180px;
+object-fit: cover;
+margin-bottom: 10px;
+
+filter: grayscale(100%);
+}
+
+/* TEXT */
+.card h3 {
+font-size: 16px;
+margin-bottom: 5px;
+}
+
+.card p {
+font-size: 14px;
+opacity: 0.8;
+}
+
+/* BUTTON */
+.btn {
+margin-top: 10px;
+padding: 10px;
+background: #fff;
+color: #000;
+border: none;
+cursor: pointer;
+font-weight: bold;
+
+transition: 0.2s;
+}
+
+.btn:hover {
+background: #000;
+color: #fff;
+border: 1px solid #fff;
+}
+
+/* FADE ANIMATION */
+.fade-in {
+opacity: 0;
+transform: translateY(20px);
+animation: fadeIn 0.6s forwards;
+}
+
+@keyframes fadeIn {
+to {
+opacity: 1;
+transform: translateY(0);
+}
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+<div class="logo">qFILL</div>
+</header>
+
+<section class="container">
+
+<div class="card fade-in" style="animation-delay: 0.1s;">
+<img src="https://vitrine.market/images/items/832345d9a82d201e7359655b88c4f23e.webp">
+<h3>Дисстрес Кроп Худи</h3>
+<p>₽7999.99</p>
+<button class="btn">КУПИТЬ</button>
+</div>
+
+<div class="card fade-in" style="animation-delay: 0.2s;">
+<img src="https://vitrine.market/images/items/20624134932fa3a25e1c7622c398fe7d.webp">
+<h3>Дизайнерские Штаны Буткат</h3>
+<p>₽6999.99</p>
+<button class="btn">КУПИТЬ</button>
+</div>
+
+<div class="card fade-in" style="animation-delay: 0.3s;">
+<img src="https://vitrine.market/images/items/5b6386c7bea24c63ce7b456fb2c2f3c9.webp">
+<h3>Трусы Суприм</h3>
+<p>₽3999.99</p>
+<button class="btn">КУПИТЬ</button>
+</div>
+
+<div class="card fade-in" style="animation-delay: 0.4s;">
+<img src="https://vitrine.market/images/items/cdca0d6766672995135791e5a5c8bed5.webp">
+<h3>Шапка</h3>
+<p>₽3999.99</p>
+<button class="btn">КУПИТЬ</button>
+</div>
+
+<div class="card fade-in" style="animation-delay: 0.1s;">
+<img src="https://vitrine.market/images/items/5ffdb6507f94b270e13d1c330b18a472.webp">
+<h3>Штаны Щинячий Патруль</h3>
+<p>₽4999.99</p>
+<button class="btn">КУПИТЬ</button>
+</div>
+
+<div class="card fade-in" style="animation-delay: 0.1s;">
+<img src="https://vitrine.market/images/items/c39f954659587eb2312dc6ced7b1e5cb.webp">
+<h3>Сумка Apex Twin</h3>
+<p>₽2099.99</p>
+<button class="btn">КУПИТЬ</button>
+</div>
+
+<div class="card fade-in" style="animation-delay: 0.1s;">
+<img src="https://vitrine.market/images/items/7a6d25ff134745f3d9b69cc07d70ef91.webp">
+<h3>Кольцо 'серебро'</h3>
+<p>₽10999.99</p>
+<button class="btn">КУПИТЬ</button>
+</div>
+
+<div class="card fade-in" style="animation-delay: 0.1s;">
+<img src="https://vitrine.market/images/items/60883de78500ce6be3ec49520355604e.webp">
+<h3>Худи i like</h3>
+<p>₽4999.99</p>
+<button class="btn">КУПИТЬ</button>
+</div>
+
+<div class="card fade-in" style="animation-delay: 0.1s;">
+<img src="https://vitrine.market/images/items/e9c7f2e1020a804a1010db7643a6cdf5.webp">
+<h3>Аромат 'кожа,кровь,замша'</h3>
+<p>₽29999.99</p>
+<button class="btn">КУПИТЬ</button>
+</div>
+
+<div class="card fade-in" style="animation-delay: 0.1s;">
+<img src="https://vitrine.market/images/items/852aa8893c5c165d3a8bce70dcf907f5.webp">
+<h3>Лампа Minor</h3>
+<p>₽59999.99</p>
+<button class="btn">КУПИТЬ</button>
+</div>
+
+</section>
+
+</body>
+</html>
